@@ -190,7 +190,7 @@ export function HeroSection({ onBookClick }: HeroSectionProps) {
               Kapsamlı Bakım
             </p>
             <p className="text-[15px] font-semibold text-white">
-              9 Modern Tedavi Alanı
+              Modern Tedavi Alanları
             </p>
           </div>
           <div className="rounded-2xl bg-[#48B9B0]/20 backdrop-blur-md border border-[#8CE8DF]/38 px-5 py-4">
