@@ -2,22 +2,22 @@ import { IMAGES } from '../data/clinicData';
 import { SafeImage } from './SafeImage';
 import { useReveal } from '../hooks/useReveal';
 
-const ABOUT_VALUES = [
+const ABOUT_STORY_POINTS = [
   {
-    title: 'Hasta Memnuniyeti',
-    text: 'Her danışanımızın beklentisini dikkatle dinler, süreci açık ve anlaşılır bir dille paylaşırız.',
+    title: 'Gazikent’te Köklü Tecrübe',
+    text: 'Bölgenin en tecrübeli diş kliniklerinden biri olmanın sorumluluğuyla her yaş grubuna güvenle hizmet veriyoruz.',
   },
   {
-    title: 'Hijyen ve Sterilizasyon',
-    text: 'Tüm tedavi alanlarında güncel klinik sterilizasyon ve enfeksiyon kontrol standartlarını uygularız.',
+    title: 'Aile Sıcaklığında Yaklaşım',
+    text: 'Kliniğimize adım attığınız ilk andan itibaren kendinizi rahat ve değerli hissedeceğiniz samimi bir ortam sunuyoruz.',
   },
   {
-    title: 'Modern Teknoloji',
-    text: 'Güncel tanı ve tedavi ekipmanlarıyla daha konforlu, öngörülebilir ve hassas çözümler sunarız.',
+    title: 'Gelişime Açık Hekimlik',
+    text: 'Biriktirdiğimiz klinik tecrübeyi, diş hekimliğindeki güncel yöntem ve materyallerle birleştirerek uyguluyoruz.',
   },
   {
-    title: 'Kişiye Özel Tedavi',
-    text: 'Tek tip uygulamalar yerine her bireyin ağız yapısı ve estetik uyumuna göre planlama yaparız.',
+    title: 'Uzun Ömürlü Çözümler',
+    text: 'Geçici müdahaleler yerine diş sağlığınızı uzun yıllar koruyan sağlam ve estetik sonuçlara odaklanıyoruz.',
   },
 ];
 
@@ -60,23 +60,23 @@ export function AboutSection() {
               Hakkımızda
             </p>
             <h2 className="text-[clamp(1.85rem,3.4vw,2.75rem)] font-bold tracking-[-0.02em] leading-[1.15] text-white mb-5">
-              Sağlık, Estetik ve Güvenin Sade Bir Buluşma Noktası
+              Gazikent’in En Tecrübeli ve Güvenilir Kliniklerinden Biri
             </h2>
             <p className="text-[16px] leading-[1.7] text-white/82 mb-4">
-              Gazikent Diş Kliniği, Gaziantep'te ağız ve diş sağlığını modern
-              hekimlik ilkeleriyle ele alan sakin, hijyenik ve danışan odaklı
-              bir klinik deneyimi sunar. Tedavi odalarımızdan bekleme alanımıza
-              kadar her detay, kendinizi rahat ve güvende hissetmeniz için
-              tasarlanmıştır.
+              Gazikent Diş Kliniği, köklü klinik deneyimi ve bölge halkının
+              duyduğu güvenle Gaziantep'te ağız ve diş sağlığının önde gelen
+              adreslerinden biri olarak hizmet vermektedir. Deneyimli kadromuzla
+              hem koruyucu hem de estetik diş hekimliğinde titiz ve kalıcı
+              sonuçlar hedefliyoruz.
             </p>
             <p className="text-[16px] leading-[1.7] text-white/82 mb-10">
-              İlk muayeneden tedavi sonrasındaki kontrol sürecine kadar şeffaf
-              bilgilendirme, güncel teknoloji ve doğal estetik anlayışıyla
-              yanınızdayız.
+              Bizim için iyi bir tedavi yalnızca teknik başarı değil; hastanın
+              kliniğimizden huzurla, güvenle ve sağlığına kavuşmuş bir gülüşle
+              ayrılmasıdır.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {ABOUT_VALUES.map((item) => (
+              {ABOUT_STORY_POINTS.map((item) => (
                 <div
                   key={item.title}
                   className="rounded-2xl bg-white/[0.07] border border-[#84E2DA]/20 p-5 backdrop-blur-sm"

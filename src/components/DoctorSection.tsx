@@ -62,29 +62,19 @@ export function DoctorSection({ onBookClick }: DoctorSectionProps) {
               <h2 className="text-[clamp(2rem,3.8vw,3rem)] font-bold tracking-[-0.025em] leading-[1.12] text-[#142B45] mb-2">
                 {CLINIC_INFO.dentist}
               </h2>
-              <p className="text-[16px] font-medium text-[#227C75] mb-7">
-                {CLINIC_INFO.dentistTitle} · {CLINIC_INFO.name}
+              <p className="text-[16px] font-medium text-[#227C75] mb-6">
+                {CLINIC_INFO.dentistTitle} · Sabit Protez ve Köprü Tedavileri
               </p>
 
-              <div className="space-y-4 text-[16px] leading-[1.75] text-[#142B45]/78 max-w-[640px] mb-9">
-                <p>
-                  Diş hekimliği pratiğini yalnızca bir tedavi süreci olarak
-                  değil; güven, dikkat ve insan odaklı bir iletişim deneyimi
-                  olarak ele alan Mehmet Kaya, Gazikent Diş Kliniği'nde her
-                  danışanına özel zaman ayırmayı öncelik haline getirir.
-                </p>
-                <p>
-                  Muayene koltuğunda yaşanan kaygıyı en aza indiren sakin
-                  yaklaşımı, her adımı şeffaf biçimde anlatan bilgilendirme
-                  tarzı ve doğal gülüş estetiğine verdiği önemle sağlıklı,
-                  uzun ömürlü sonuçlar amaçlamaktadır.
-                </p>
-                <p>
-                  Koruyucu bakımdan estetik uygulamalara kadar tüm süreçlerde,
-                  hastanın rahatlığını ve ağız sağlığının sürekliliğini merkeze
-                  alan bir hekimlik anlayışıyla Gaziantep'te hizmet vermektedir.
-                </p>
-              </div>
+              <p className="text-[16px] md:text-[17px] leading-[1.7] text-[#142B45]/80 max-w-[580px] mb-8">
+                Gazikent Diş Kliniği'nde{' '}
+                <span className="font-semibold text-[#142B45]">
+                  sabit protez ve köprü tedavileri
+                </span>{' '}
+                alanındaki uzmanlığıyla doğal görünümlü, dayanıklı ve kişiye
+                özel çözümler sunar. Sakin iletişimi ve özenli yaklaşımıyla her
+                süreci konforlu hale getirir.
+              </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
                 <button

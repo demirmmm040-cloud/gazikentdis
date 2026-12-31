@@ -56,23 +56,14 @@ export function GallerySection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {GALLERY_ITEMS.map((item, idx) => {
-            const spanClass =
-              idx === 0
-                ? 'md:col-span-7 aspect-[16/10]'
-                : idx === 1
-                  ? 'md:col-span-5 aspect-[4/3] md:aspect-auto'
-                  : idx === 2
-                    ? 'md:col-span-5 aspect-[4/3] md:aspect-auto'
-                    : 'md:col-span-7 aspect-[16/10]';
-
             return (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => setActiveIndex(idx)}
-                className={`group relative rounded-[26px] overflow-hidden text-left bg-[#142B45] ring-1 ring-[#48B9B0]/25 shadow-[0_12px_32px_rgba(20,43,69,0.10)] cursor-pointer min-h-[240px] ${spanClass}`}
+                className="group relative rounded-[26px] overflow-hidden text-left bg-[#142B45] ring-1 ring-[#142B45]/10 shadow-[0_12px_32px_rgba(20,43,69,0.08)] cursor-pointer aspect-[4/3]"
                 aria-label={`${item.title} fotoğrafını büyüt`}
               >
                 <SafeImage

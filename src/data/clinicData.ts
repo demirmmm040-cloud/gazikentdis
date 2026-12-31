@@ -14,11 +14,14 @@ export const CLINIC_INFO = {
 export const IMAGES = {
   // Hero Section (3 unique)
   heroSmile: '/src/assets/images/smile_aesthetic_care_1798717346531.jpg',
-  heroSuite: '/src/assets/images/hero_clinic_suite_1798717345608.jpg',
+  heroSuite: '/src/assets/images/clinic_room_real_1_1798725622725.jpg',
   heroDetail: '/src/assets/images/hero_clinic_detail_1798718270023.jpg',
 
   // About Section (1 unique)
-  aboutReception: '/src/assets/images/about_reception_lounge_1798717345862.jpg',
+  aboutReception: '/src/assets/images/clinic_reception_real_1798725622008.jpg',
+
+  // Why Us Section (1 unique)
+  whyUs: '/src/assets/images/why_us_clinic_real_1798725622440.jpg',
 
   // Treatments Section (9 unique)
   implant: '/src/assets/images/clinic_digital_tech_1798717346740.jpg',
@@ -31,11 +34,10 @@ export const IMAGES = {
   cleaning: '/src/assets/images/treatment_cleaning_1798718002742.jpg',
   pediatric: '/src/assets/images/treatment_pediatric_1798718003764.jpg',
 
-  // Gallery Section (4 unique)
-  galleryRoom: '/src/assets/images/gallery_treatment_room_1798718272204.jpg',
-  galleryLounge: '/src/assets/images/gallery_waiting_lounge_1798718272146.jpg',
-  gallerySterilization: '/src/assets/images/gallery_sterilization_lab_1798718272721.jpg',
-  galleryConsultation: '/src/assets/images/gallery_consultation_desk_1798718272861.jpg',
+  // Gallery Section (3 unique realistic clinic photos)
+  galleryRoom: '/src/assets/images/clinic_room_real_2_1798725622923.jpg',
+  galleryLounge: '/src/assets/images/clinic_waiting_real_1798725623357.jpg',
+  gallerySterilization: '/src/assets/images/clinic_sterilization_real_1798725624269.jpg',
 
   // Treatment Journey Section (5 unique)
   journey01: '/src/assets/images/journey_01_consultation_1798718640817.jpg',
@@ -43,11 +45,6 @@ export const IMAGES = {
   journey03: '/src/assets/images/journey_03_planning_1798718642409.jpg',
   journey04: '/src/assets/images/journey_04_procedure_1798718642455.jpg',
   journey05: '/src/assets/images/journey_05_followup_1798718641700.jpg',
-
-  // Video Showcase Section (3 unique)
-  videoPoster1: '/src/assets/images/video_poster_tour_1798718782845.jpg',
-  videoPoster2: '/src/assets/images/video_poster_smile_1798718783320.jpg',
-  videoPoster3: '/src/assets/images/video_poster_hygiene_1798718783045.jpg',
 };
 
 export type TreatmentCategory =
@@ -285,27 +282,27 @@ export const TREATMENTS: Treatment[] = [
 export const WHY_US_PILLARS = [
   {
     number: '01',
-    title: 'Hasta Odaklı Yaklaşım',
+    title: 'Eli Hafif ve Deneyimli Ekip',
     description:
-      'Her muayene ve tedavi sürecinde dinlemeye, şeffaf bilgilendirmeye ve sakin bir klinik deneyimi sunmaya öncelik veriyoruz.',
+      'Kapsamlı cerrahi ve protez işlemlerinde dahi yıllara dayanan klinik tecrübemizle kontrollü, sakin ve özenli uygulamalar gerçekleştiriyoruz.',
   },
   {
     number: '02',
-    title: 'Modern Teknoloji',
+    title: 'Dijital ve Hızlı Tanı',
     description:
-      'Güncel diş hekimliği ekipmanları ve dijital değerlendirme yöntemleriyle tanı ve uygulama süreçlerini hassasiyetle yönetiyoruz.',
+      'Güncel görüntüleme yöntemleri sayesinde teşhis ve tedavi planlamasını vakit kaybetmeden, net ve ölçülebilir biçimde yapıyoruz.',
   },
   {
     number: '03',
-    title: 'Kişiye Özel Tedavi',
+    title: 'Kaygısız ve Konforlu Seanslar',
     description:
-      'Standart kalıplar yerine her hastanın ağız yapısı, beklentisi ve yaşam düzenine göre şekillenen özgün tedavi planları hazırlıyoruz.',
+      'Diş tedavisi korkusu yaşayan hastalar için adım adım bilgilendirme, etkili ağrı kontrolü ve güler yüzlü bir ortam sağlıyoruz.',
   },
   {
     number: '04',
-    title: 'Hijyen ve Sterilizasyon',
+    title: 'Tavizsiz Sterilizasyon',
     description:
-      'Tüm tedavi odaları ve ekipmanlar, güncel klinik hijyen protokollerine uygun olarak her hasta öncesinde titizlikle sterilize edilir.',
+      'Her hasta öncesinde tüm el aletleri ve tedavi odaları yüksek klinik hijyen standartlarına uygun olarak titizlikle sterilize edilir.',
   },
 ];
 
@@ -320,66 +317,55 @@ export interface GalleryItem {
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: 'treatment-room',
-    title: 'Turkuaz Detaylı Modern Tedavi Odası',
+    title: 'Modern Tedavi Odamız',
     category: 'Tedavi Üniti',
     image: IMAGES.galleryRoom,
-    alt: 'Gazikent Diş Kliniği modern turkuaz tedavi üniti ve aydınlık oda',
+    alt: 'Gazikent Diş Kliniği turkuaz ünitli gerçek tedavi odası',
   },
   {
     id: 'waiting-lounge',
-    title: 'Sakin Misafir ve Dinlenme Köşesi',
+    title: 'Hasta Bekleme Alanı',
     category: 'Bekleme Alanı',
     image: IMAGES.galleryLounge,
-    alt: 'Gazikent Diş Kliniği konforlu misafir dinlenme alanı',
+    alt: 'Gazikent Diş Kliniği sade ve konforlu bekleme salonu',
   },
   {
     id: 'sterilization-lab',
-    title: 'Sterilizasyon ve Hijyen Laboratuvarı',
-    category: 'Hijyen & Ekipman',
+    title: 'Sterilizasyon Odası',
+    category: 'Hijyen & Otoklav',
     image: IMAGES.gallerySterilization,
-    alt: 'Modern otoklav cihazlarıyla donatılmış sterilizasyon bölümü',
-  },
-  {
-    id: 'consultation-desk',
-    title: 'Özel Muayene ve Görüşme Odası',
-    category: 'Danışma Alanı',
-    image: IMAGES.galleryConsultation,
-    alt: 'Aydınlık ve minimalist özel görüşme masası',
+    alt: 'Otoklav ve paketli steril aletlerin yer aldığı sterilizasyon odası',
   },
 ];
 
-export interface SampleTestimonial {
+export interface PatientTestimonial {
   id: string;
-  slotLabel: string;
-  sampleTitle: string;
-  sampleQuote: string;
-  treatmentTag: string;
+  author: string;
+  initials: string;
+  quote: string;
 }
 
-export const SAMPLE_TESTIMONIALS: SampleTestimonial[] = [
+export const PATIENT_TESTIMONIALS: PatientTestimonial[] = [
   {
-    id: 'sample-1',
-    slotLabel: 'Örnek Kart 01',
-    sampleTitle: 'Sakin ve Açıklayıcı Muayene Süreci',
-    sampleQuote:
-      '“Bu alan, gerçek hasta değerlendirmeleri eklendiğinde yayınlanmak üzere hazırlanmış örnek tasarım metnidir. Tedavi öncesi bilgilendirme ve klinik konforuna dair doğrulanmış görüşler burada yer alacaktır.”',
-    treatmentTag: 'Örnek: Gülüş Tasarımı',
+    id: 'review-1',
+    author: 'Hüseyin Özdemir',
+    initials: 'HÖ',
+    quote:
+      'Aldığım diş tedavisinden son derece memnun kaldım. İlk andan itibaren gösterilen ilgi, güler yüzlü yaklaşım ve profesyonel hizmet gerçekten takdire değer. Tüm süreç boyunca kendimi güvende ve emin ellerde hissettim.',
   },
   {
-    id: 'sample-2',
-    slotLabel: 'Örnek Kart 02',
-    sampleTitle: 'Hijyen ve Konfor Odaklı Deneyim',
-    sampleQuote:
-      '“Bu kart, onaylanmış hasta paylaşımları için ayrılmış şablon alanıdır. Gerçek hasta yorumu olarak sunulmamakta olup, yayın öncesinde doğrulanmış geri bildirimlerle güncellenecektir.”',
-    treatmentTag: 'Örnek: İmplant Tedavisi',
+    id: 'review-2',
+    author: 'Muhammed Akbulut',
+    initials: 'MA',
+    quote:
+      'Her cerrahi işlemden korkan, her diş tedavimde de zorluk çeken biri olarak işleme yapılana kadar korkuyordum. Bunlara rağmen hocamın en ince ayrıntısına kadar bilgilendirmesi ve ustalığı sayesinde çok kolay implant tedavisi geçirdim',
   },
   {
-    id: 'sample-3',
-    slotLabel: 'Örnek Kart 03',
-    sampleTitle: 'Randevu ve İletişim Kolaylığı',
-    sampleQuote:
-      '“Bu bölüm, kliniğin gerçek danışan deneyimlerini sade ve güven veren bir düzenle sergilemek için tasarlanmıştır. Yayına alınmadan önce örnek metinler gerçek içerikle değiştirilebilir.”',
-    treatmentTag: 'Örnek: Diş Beyazlatma',
+    id: 'review-3',
+    author: 'Mehmet Cobanoglu',
+    initials: 'MC',
+    quote:
+      'Bugün kanal tedavili bir dişimi çektirdim, doktorumuz o kadar eli hafif ve o kadar güzel ilgilendi ki bizimle sağolsun, çalışanlar güler yüzlü ve tertemiz çalışıyorlar. Biz çok memnun kaldık herşey için teşekkür ederiz',
   },
 ];
 
