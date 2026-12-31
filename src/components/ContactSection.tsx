@@ -99,17 +99,17 @@ export function ContactSection() {
           <div className="lg:col-span-7 bg-white rounded-[30px] overflow-hidden border border-[#48B9B0]/25 shadow-[0_14px_38px_rgba(20,43,69,0.07)] flex flex-col min-h-[360px]">
             <div className="flex-1 min-h-[320px] relative bg-[#DCEEEF]">
               <iframe
-                title="Gazikent Diş Kliniği - Gaziantep Harita"
-                src="https://maps.google.com/maps?q=Gaziantep,T%C3%BCrkiye&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                title="Gazikent Diş Kliniği Harita Konumu"
+                src="https://maps.google.com/maps?q=37.095623,37.422736&t=&z=17&ie=UTF8&iwloc=&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 className="w-full h-full min-h-[320px] border-0"
               />
             </div>
             <div className="px-6 py-4 bg-[#F5FAFA] border-t border-[#48B9B0]/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[13px] text-[#142B45]/70">
-              <span>Harita şu anda genel Gaziantep konumunu göstermektedir.</span>
+              <span className="tabular-nums">Gazikent Diş Kliniği · 37.095623, 37.422736</span>
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Gaziantep,T%C3%BCrkiye"
+                href="https://www.google.com/maps/search/?api=1&query=37.095623,37.422736"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-[#227C75] hover:text-[#142B45] transition-colors whitespace-nowrap"
