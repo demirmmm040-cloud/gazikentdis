@@ -1,0 +1,6 @@
+{
+  "name": "Gazikent Diş Kliniği",
+  "description": "Gaziantep'te Diş Hekimi Mehmet Kaya liderliğinde implant, zirkonyum kaplama, gülüş tasarımı ve modern diş hekimliği hizmetleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
