@@ -21,7 +21,7 @@ export const IMAGES = {
   aboutReception: '/src/assets/images/clinic_reception_real_1798725622008.jpg',
 
   // Why Us Section (1 unique)
-  whyUs: '/src/assets/images/why_us_clinic_real_1798725622440.jpg',
+  whyUs: '/src/assets/images/why_us_clean_room_1798726514949.jpg',
 
   // Treatments Section (9 unique)
   implant: '/src/assets/images/clinic_digital_tech_1798717346740.jpg',
@@ -483,16 +483,16 @@ export const CLINIC_VIDEOS: ClinicVideoSlot[] = [
   {
     id: 'video-01',
     label: 'Video 01',
-    title: 'Diş Taşı Temizliği ve Polisaj',
-    subtitle: 'Profesyonel plak, tartar temizliği ve parlatma uygulaması',
-    videoUrl: '/assets/aistudio/1231_1d5e4690.mp4',
+    title: 'Çürük Temizleme ve Dolgu',
+    subtitle: 'Sağlıklı diş dokusunu koruyan estetik dolgu süreci',
+    videoUrl: '/assets/aistudio/1231__1__4cbabdad.mp4',
   },
   {
     id: 'video-02',
     label: 'Video 02',
-    title: 'Çürük Temizleme ve Dolgu',
-    subtitle: 'Sağlıklı diş dokusunu koruyan estetik dolgu süreci',
-    videoUrl: '/assets/aistudio/1231__1__4cbabdad.mp4',
+    title: 'Diş Taşı Temizliği ve Polisaj',
+    subtitle: 'Profesyonel plak, tartar temizliği ve parlatma uygulaması',
+    videoUrl: '/assets/aistudio/1231_1d5e4690.mp4',
   },
   {
     id: 'video-03',

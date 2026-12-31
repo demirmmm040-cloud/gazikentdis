@@ -5,19 +5,19 @@ import { useReveal } from '../hooks/useReveal';
 const ABOUT_STORY_POINTS = [
   {
     title: 'Gazikent’te Köklü Tecrübe',
-    text: 'Bölgenin en tecrübeli diş kliniklerinden biri olmanın sorumluluğuyla her yaş grubuna güvenle hizmet veriyoruz.',
+    text: 'Her yaş grubuna yılların birikimiyle güvenilir hizmet.',
   },
   {
     title: 'Aile Sıcaklığında Yaklaşım',
-    text: 'Kliniğimize adım attığınız ilk andan itibaren kendinizi rahat ve değerli hissedeceğiniz samimi bir ortam sunuyoruz.',
+    text: 'İlk andan itibaren samimi ve rahat bir ortam.',
   },
   {
     title: 'Gelişime Açık Hekimlik',
-    text: 'Biriktirdiğimiz klinik tecrübeyi, diş hekimliğindeki güncel yöntem ve materyallerle birleştirerek uyguluyoruz.',
+    text: 'Deneyimimizi güncel yöntem ve materyallerle buluşturuyoruz.',
   },
   {
     title: 'Uzun Ömürlü Çözümler',
-    text: 'Geçici müdahaleler yerine diş sağlığınızı uzun yıllar koruyan sağlam ve estetik sonuçlara odaklanıyoruz.',
+    text: 'Sağlığınızı yıllarca koruyan kalıcı tedaviler.',
   },
 ];
 
@@ -62,16 +62,10 @@ export function AboutSection() {
             <h2 className="text-[clamp(1.85rem,3.4vw,2.75rem)] font-bold tracking-[-0.02em] leading-[1.15] text-white mb-5">
               Gazikent’in En Tecrübeli ve Güvenilir Kliniklerinden Biri
             </h2>
-            <p className="text-[16px] leading-[1.7] text-white/82 mb-4">
-              Gazikent Diş Kliniği, köklü klinik deneyimi ve bölge halkının
-              duyduğu güvenle Gaziantep'te ağız ve diş sağlığının önde gelen
-              adreslerinden biri olarak hizmet vermektedir. Deneyimli kadromuzla
-              hem koruyucu hem de estetik diş hekimliğinde titiz ve kalıcı
-              sonuçlar hedefliyoruz.
-            </p>
-            <p className="text-[16px] leading-[1.7] text-white/82 mb-10">
-              Bizim için iyi bir tedavi yalnızca teknik başarı değil; hastanın
-              kliniğimizden huzurla, güvenle ve sağlığına kavuşmuş bir gülüşle
+            <p className="text-[16px] leading-[1.7] text-white/82 mb-9">
+              Köklü tecrübemiz ve bölge halkının güveniyle Gaziantep'te koruyucu
+              ve estetik diş hekimliği hizmeti veriyoruz. Amacımız; her
+              hastamızın kliniğimizden huzurla ve sağlıklı bir gülüşle
               ayrılmasıdır.
             </p>
 

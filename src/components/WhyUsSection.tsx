@@ -39,11 +39,10 @@ export function WhyUsSection() {
             <div className="w-full rounded-[28px] overflow-hidden ring-1 ring-[#84E2DA]/25 shadow-[0_22px_54px_rgba(6,19,32,0.34)] min-h-[300px] lg:min-h-full">
               <SafeImage
                 src={IMAGES.whyUs}
-                alt="Steril ekipman hazırlığı yapılan gerçek diş kliniği ortamı"
-                objectPosition="center 22%"
+                alt="Steril paketli el aletleri ve turkuaz ünitin yer aldığı temiz diş kliniği odası"
                 wrapperClassName="w-full h-full"
-                className="w-full h-full object-cover"
-                fallbackTitle="Gazikent Diş Kliniği Sterilizasyon ve Hazırlık"
+                className="w-full h-full object-cover object-center"
+                fallbackTitle="Gazikent Diş Kliniği Hijyen ve Hazırlık"
               />
             </div>
           </div>
